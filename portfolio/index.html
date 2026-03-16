@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Portfolio</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ═══ Parallax Background ═══ -->
+    <div id="parallax-bg">
+        <div id="px-layer1"></div>
+        <div id="px-layer2"></div>
+        <div id="px-grid"></div>
+        <div id="px-orb1"></div>
+        <div id="px-orb2"></div>
+        <div id="px-orb3"></div>
+        <div id="px-orb4"></div>
+        <div id="px-orb5"></div>
+        <div id="px-geo1"></div>
+        <div id="px-geo2"></div>
+        <div id="px-geo3"></div>
+        <div id="px-geo4"></div>
+        <div id="px-geo5"></div>
+    </div>
+
+    <!-- Loader -->
+    <div id="page-loader">
+        <div class="loader-logo">KCM</div>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- Back to top -->
+    <button id="back-to-top" title="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <canvas id="particles-canvas"></canvas>
+        <div class="floating-shapes" id="floating-shapes"></div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 text-center text-lg-start hero-content">
+                    <div class="hero-image-container">
+                        <img id="heroImage" src="image/OIP.webp" width="300" height="300" class="hero-profile-img" alt="Profile">
+                        <div class="creative-badge">Student</div>
+                    </div>
+                </div>
+                <div class="col-lg-6 hero-content">
+                    <h1 class="hero-title glitch" data-text="Maligaya, Kevin Carl" id="hero-title-el">Maligaya, Kevin Carl</h1>
+                    <p class="hero-subtitle"><span class="typewriter" id="typewriter-el"></span></p>
+                    <div class="specialty-tags">
+                        <span class="specialty-tag"><i class="bi bi-camera-video me-2"></i>Video Production</span>
+                        <span class="specialty-tag"><i class="bi bi-palette me-2"></i>Graphic Design</span>
+                        <span class="specialty-tag"><i class="bi bi-camera me-2"></i>Photography</span>
+                        <span class="specialty-tag"><i class="bi bi-film me-2"></i>3D Animation & Web Dev </span>
+
+                    </div>
+                    <a href="#portfolio" class="btn-creative"><span>View My Work</span></a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-dot"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+
+        <!-- ═══ About Parallax Layers ═══ -->
+        <div class="sec-px-wrap" id="about-px">
+            <div class="apx-blob apx-b1"></div>
+            <div class="apx-blob apx-b2"></div>
+            <div class="apx-blob apx-b3"></div>
+            <div class="apx-ring apx-r1"></div>
+            <div class="apx-ring apx-r2"></div>
+            <div class="apx-stripes"></div>
+            <span class="apx-dot" style="top:10%;left:6%;width:8px;height:8px;--delay:0s"></span>
+            <span class="apx-dot" style="top:25%;left:90%;width:5px;height:5px;--delay:.7s"></span>
+            <span class="apx-dot" style="top:52%;left:13%;width:10px;height:10px;--delay:1.3s"></span>
+            <span class="apx-dot" style="top:70%;left:82%;width:6px;height:6px;--delay:.4s"></span>
+            <span class="apx-dot" style="top:87%;left:45%;width:7px;height:7px;--delay:1.9s"></span>
+            <span class="apx-dot" style="top:40%;left:58%;width:4px;height:4px;--delay:2.4s"></span>
+        </div>
+
+        <div class="container">
+            <div class="section-title-container reveal">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle mt-2">Passionate about creating visual stories</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image reveal-left">
+                    <img src="image/Profile.jpg" width="500" height="750" class="about-img" alt="Profile">
+                </div>
+                <div class="about-text reveal-right">
+                    <h3>Asiatech Multimedia Student</h3>
+                    <p>Hello! I'm Kevin Carl M. Maligaya a multimedia arts student on Asia Technological School of Science and Arts. I'm passionate about bringing ideas to life through various creative mediums. My journey in multimedia has been an exciting blend of learning, experimenting, and creating.</p>
+                    <p>I have a medium experience in video production, graphic design, animation, and photography. Each project is an opportunity to push creative boundaries and develop new skills.</p>
+                    <p>Currently pursuing my degree in Multimedia Arts, I'm constantly exploring new techniques and technologies to enhance my creative toolkit.</p>
+                    <div class="stats-row">
+                        <div class="stat-item reveal">
+                            <div class="stat-number"><span class="counting" data-target="20">0</span>+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item reveal">
+                            <div class="stat-number"><span class="counting" data-target="3">0</span></div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+
+        <!-- ═══ Skills Parallax Layers ═══ -->
+        <div class="sec-px-wrap" id="skills-px">
+            <div class="spx-blob spx-b1"></div>
+            <div class="spx-blob spx-b2"></div>
+            <div class="spx-blob spx-b3"></div>
+            <div class="spx-grid"></div>
+            <div class="spx-shape spx-s1"></div>
+            <div class="spx-shape spx-s2"></div>
+            <div class="spx-shape spx-s3"></div>
+            <div class="spx-shape spx-s4"></div>
+            <span class="apx-dot spx-dot" style="top:8%;left:22%;width:6px;height:6px;--delay:.5s"></span>
+            <span class="apx-dot spx-dot" style="top:30%;left:92%;width:9px;height:9px;--delay:1.1s"></span>
+            <span class="apx-dot spx-dot" style="top:68%;left:4%;width:5px;height:5px;--delay:.2s"></span>
+            <span class="apx-dot spx-dot" style="top:85%;left:67%;width:8px;height:8px;--delay:1.7s"></span>
+            <span class="apx-dot spx-dot" style="top:50%;left:48%;width:4px;height:4px;--delay:2.2s"></span>
+        </div>
+
+        <div class="container">
+            <div class="section-title-container reveal">
+                <h2 class="section-title">My Skills</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle mt-2">Tools & technologies I work with</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-item reveal tilt-card">
+                    <div class="skill-icon"><i class="bi bi-camera-video-fill"></i></div>
+                    <div class="skill-name">Video Editing</div>
+                    <div class="skill-desc">Alight Motion, Capcut, Tiktok</div>
+                </div>
+                <div class="skill-item reveal tilt-card">
+                    <div class="skill-icon"><i class="bi bi-palette-fill"></i></div>
+                    <div class="skill-name">Graphic Design</div>
+                    <div class="skill-desc">Canva, Photopea, Illustrator</div>
+                </div>
+                <div class="skill-item reveal tilt-card">
+                    <div class="skill-icon"><i class="bi bi-film"></i></div>
+                    <div class="skill-name">Motion Graphics</div>
+                    <div class="skill-desc">Blender 3D</div>
+                </div>
+                <div class="skill-item reveal tilt-card">
+                    <div class="skill-icon"><i class="bi bi-camera-fill"></i></div>
+                    <div class="skill-name">Photography</div>
+                    <div class="skill-desc">Lightroom, Camera Raw</div>
+                </div>
+                <div class="skill-item reveal tilt-card">
+                    <div class="skill-icon"><i class="bi bi-grid-3x3-gap-fill"></i></div>
+                    <div class="skill-name">UI/UX Design</div>
+                    <div class="skill-desc">Figma, Visual Studio</div>
+                </div>
+                <div class="skill-item reveal tilt-card">
+                    <div class="skill-icon"><i class="bi bi-code-slash"></i></div>
+                    <div class="skill-name">Web Design</div>
+                    <div class="skill-desc">HTML, CSS, JavaScript</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section">
+
+        <!-- All background layers wrapped so only they get clipped -->
+        <div class="portfolio-bg-wrap">
+            <div class="portfolio-orb p-orb-1"></div>
+            <div class="portfolio-orb p-orb-2"></div>
+            <div class="portfolio-orb p-orb-3"></div>
+        </div>
+
+        <!-- Concentric rings (scroll-parallax via JS) -->
+        <div class="portfolio-ring r1" id="p-ring1"></div>
+        <div class="portfolio-ring r2" id="p-ring2"></div>
+        <div class="portfolio-ring r3" id="p-ring3"></div>
+        <div class="portfolio-ring r4" id="p-ring4"></div>
+
+        <!-- Floating multimedia icons (generated by JS, clipped within layer) -->
+        <div class="portfolio-parallax-layer" id="portfolio-float-layer"></div>
+
+        <div class="container">
+            <div class="section-title-container reveal">
+                <h2 class="section-title">My Portfolio</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle mt-2">A collection of my creative work</p>
+            </div>
+            <div class="category-filters reveal">
+                <button class="filter-btn active" data-filter="all">All Work</button>
+                <button class="filter-btn" data-filter="video">Video Production</button>
+                <button class="filter-btn" data-filter="design">Graphic Design</button>
+                <button class="filter-btn" data-filter="photo">Photography</button>
+                <button class="filter-btn" data-filter="animation">3D Animation</button>
+                <button class="filter-btn" data-filter="web">Web Dev</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item reveal tilt-card" data-category="video">
+                    <img src="image/BOTANTE - POSTER.png" alt="Project" class="portfolio-img">
+                    <a href="https://drive.google.com/file/d/1lZs9Oprn3MERrb9TGoprwstDC6n5-Aer/view?usp=drive_link" target="Project" class="portfolio-img"></a>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-category">Video Production</div>
+                        <h3 class="portfolio-title">Short Film - "Botante"</h3>
+                        <p class="portfolio-desc">A 15-minute narrative short film exploring the reality of Political in the Philippines</p>
+                        <div class="portfolio-tools">
+                            <span class="tool-badge">Premiere Pro</span>
+                            <span class="tool-badge">After Effects</span>
+                            <span class="tool-badge">Color Grading</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal tilt-card" data-category="design">
+                    <img src="image/Prefinal Quiz Maligaya.jpg" alt="Project" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-category">Graphic Design</div>
+                        <h3 class="portfolio-title">Pre-Final</h3>
+                        <p class="portfolio-desc">Recreation of Image</p>
+                        <div class="portfolio-tools">
+                            <span class="tool-badge">Adobe</span>
+                            <span class="tool-badge">Photoshop</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal tilt-card" data-category="photo">
+                    <img src="image/refletion.jpg" alt="Project" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-category">Photography</div>
+                        <h3 class="portfolio-title">Activity</h3>
+                        <p class="portfolio-desc">Reflection</p>
+                        <div class="portfolio-tools">
+                            <span class="tool-badge">Photoshop</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal tilt-card" data-category="photo">
+                    <img src="image/miniature.jpeg" alt="Project" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-category">Photography</div>
+                        <h3 class="portfolio-title">Miniature Toy</h3>
+                        <p class="portfolio-desc">Mini Cooper Toy Cr</p>
+                        <div class="portfolio-tools">
+                            <span class="tool-badge">Sample Product</span>
+                            <span class="tool-badge">Iphone 13</span>
+                            <span class="tool-badge">Photopea</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal tilt-card" data-category="animation">
+                    <img src="image/Jersey.jpeg" alt="Project" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-category">3D Animation</div>
+                        <h3 class="portfolio-title">Sample Jersey for Inter Barangay</h3>
+                        <p class="portfolio-desc">Themed after the history of the Barangay</p>
+                        <div class="portfolio-tools">
+                            <span class="tool-badge">Blender 3D</span>
+                            <span class="tool-badge">Canva</span>
+                            <span class="tool-badge">Motion Graphics</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal tilt-card" data-category="design">
+                    <img src="image/MALIGAYA.jpg" alt="Project" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-category">Graphic Design</div>
+                        <h3 class="portfolio-title">Webpage</h3>
+                        <p class="portfolio-desc">Advertisement Sample</p>
+                        <div class="portfolio-tools">
+                            <span class="tool-badge">Photoshop</span>
+                            <span class="tool-badge">Illustrator</span>
+                            <span class="tool-badge">Typography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal tilt-card" data-category="photo">
+                    <img src="image/sunset.jpeg" alt="Project" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-category">Photography</div>
+                        <h3 class="portfolio-title">Sunset Photography</h3>
+                        <p class="portfolio-desc">Sunset in Batangas beach</p>
+                        <div class="portfolio-tools">
+                            <span class="tool-badge">Iphone 13</span>
+                            <span class="tool-badge">Lightroom</span>
+                            <span class="tool-badge">HDR</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal tilt-card" data-category="web">
+                    <img src="image/hospital.webp" alt="Project" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-category">Web Dev</div>
+                        <h3 class="portfolio-title">Hospitality Web Design</h3>
+                        <p class="portfolio-desc">Website for Hospital</p>
+                        <div class="portfolio-tools">
+                            <span class="tool-badge">HTML</span>
+                            <span class="tool-badge">CSS</span>
+                            <span class="tool-badge">Java Script</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal tilt-card" data-category="design">
+                    <img src="image/EMPRESS (2).png" alt="Project" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-category">Graphic Design</div>
+                        <h3 class="portfolio-title">SELG Campaign</h3>
+                        <p class="portfolio-desc">Candidate Poster</p>
+                        <div class="portfolio-tools">
+                            <span class="tool-badge">Photoshop</span>
+                            <span class="tool-badge">Canva</span>
+                            <span class="tool-badge">Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-title-container reveal">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line" style="background:rgba(255,255,255,0.5)"></div>
+                <p class="section-subtitle mt-2">Let's collaborate on your next project</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item reveal">
+                        <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
+                        <h4>Email</h4>
+                        <p><a href="mailto:kevincarlmaligaya@gmail.com">kevincarlmaligaya@gmail.com</a></p>
+                    </div>
+                    <div class="contact-item reveal">
+                        <div class="contact-icon"><i class="bi bi-telephone-fill"></i></div>
+                        <h4>Phone</h4>
+                        <p>+63920 766 7017</p>
+                    </div>
+                    <div class="contact-item reveal">
+                        <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                        <h4>Location</h4>
+                        <p>Sta. Rosa, Laguna, Philippines</p>
+                    </div>
+                </div>
+                <div class="contact-form reveal">
+                    <form id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                    <input type="hidden" name="form-name" value="contact">
+                    <p class="d-none"><label>Don't fill this out: <input name="bot-field"></label></p>
+                        <div class="mb-3">
+                            <label class="form-label">Your Name</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Your Email</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Subject</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit"><span>Send Message</span></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.instagram.com/@im_not_basy" target="_blank" class="social-link" title="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.facebook.com/@kevincarl.maligaya.3" target="_blank" class="social-link" title="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.linkedin.com/in/kevin-maligaya-2b98b43b7/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bxxn3RCqMQ2uoZstDEaQvIw%3D%3D" target="_blank" class="social-link" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="/cdn-cgi/l/email-protection#d1e0fce3e2e1e2e2e091b0a2b8b0a5b4b2b9ffb4b5a4ffa1b9" class="social-link" title="Email"><i class="bi bi-envelope-fill"></i></a>
+            </div>
+            <p>&copy; 2026 Kevin Carl Maligaya. All creative rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="javascript.js"></script>
+</body>
+</html>
